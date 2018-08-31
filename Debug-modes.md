@@ -3,8 +3,22 @@ Two debug modes exist and cohabit; one comes from the Virtual Jaguar legacy and 
 The user has to decide what debug mode to use; the emulator UI will adapt following the mode.
 
 ## Alpine mode
-This mode has several features: Memory Browser, CPU Browser, OP Browser, 68K Listing Browser, and RISC Listing Browser.<br>
-A Stack Browser has been added in this mode.
+This mode has several features
+1. Memory Browser
+2. CPU Browser (68K, GPU and DSP)<br>
+This feature has a breakpoint allowance
+3. OP Browser
+4. 68K Listing Browser
+5. RISC Listing Browser.
+6. Stack Browser.
 
 ## Debugger mode
-This mode include the Alpine mode features and additional ones: Exception Vector Table (68K), All Watch, Local, Call Stack, Heap Allocator, 4 memory (with extended feature).
+This mode includes the Alpine mode features and additional ones
+1. Exception Vector Table (68K)
+2. All Watch variables
+3. Local variables
+4. Call Stack
+5. Heap Allocator
+6. 4 memory windows (with an extended feature).<br>
+7. 68K assembly code tracing (step in and over), and view of the current DSP/GPU code, in separate tabs.
+8. Restart
