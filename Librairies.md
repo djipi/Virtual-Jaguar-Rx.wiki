@@ -1,5 +1,9 @@
 The original Virtual Jaguar requires zlib, SDL, and QT5; then, for the debugger support, additional libraries have been added libelf, and libdwarf.
 
+# libdwarf
+https://www.prevanders.net/dwarf.html<br>
+DWARF debugging information library.
+
 # libelf
 http://www.mr511.de/software<br>
 ELF object file access library. Version 0.8.13 is currently used.
