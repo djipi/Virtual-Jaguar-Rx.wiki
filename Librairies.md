@@ -4,4 +4,7 @@ The original Virtual Jaguar requires zlib, SDL, and QT5; then, for the debugger 
 https://zlib.net/<br>
 Compression Library; it can be the 1.2.8 or 1.2.11 version; the last one is currently used.
 
+# SDL
+https://www.libsdl.org/<br>
+Simple DirectMedia Layer is a cross-platform development library designed to provide low level access to audio, keyboard, mouse, joystick, and graphics hardware via OpenGL and Direct3D. The 1.2.15 version is currently required.
 
