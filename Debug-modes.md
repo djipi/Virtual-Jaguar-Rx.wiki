@@ -9,7 +9,8 @@ This feature has a breakpoint allowance
 3. OP Browser
 4. 68K Listing Browser
 5. RISC Listing Browser.
-6. Stack Browser.
+6. Stack Browser<br>
+This feature is available since the Rx version
 
 # Debugger mode
 This mode includes the Alpine mode features and additional ones
