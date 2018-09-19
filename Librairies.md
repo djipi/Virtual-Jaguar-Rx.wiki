@@ -5,7 +5,7 @@ Version 5.9.1 is used.
 
 # libdwarf
 https://www.prevanders.net/dwarf.html<br>
-DWARF debugging information library.
+DWARF debugging information library. Version 1.41 is currently used.
 
 # libelf
 http://www.mr511.de/software<br>
