@@ -4,21 +4,26 @@ The user has to decide what debug mode to use; the emulator UI will adapt follow
 # Alpine mode
 This mode has several features
 1. Memory Browser
-2. CPU Browser (68K, GPU and DSP)<br>
+2. CPU Browser (M68K, GPU and DSP)<br>
 This feature has a breakpoint allowance
 3. OP Browser
-4. 68K Listing Browser
-5. RISC Listing Browser.
+4. M68K Listing Browser
+5. RISC Listing Browser
 6. Stack Browser<br>
 This feature is available since the Rx version
 
 # Debugger mode
 This mode includes the Alpine mode features and additional ones
-1. Exception Vector Table (68K)
-2. All Watch variables
-3. Local variables
-4. Call Stack
+1. All Watch variables
+2. Breakpoints for M68K functions<br>
+Include delete and disable breakpoints
+3. Call Stack
+4. Exception Vector Table (M68K)
 5. Heap Allocator
-6. 4 memory windows (with an extended feature).<br>
-7. 68K assembly code tracing (step in and over), and view of the current DSP/GPU code, in separate tabs.
-8. Restart
+6. Locals variables
+7. Memory windows (with an extended feature)
+8. Restart of the code
+9. Save memory dump
+10. View of the current M68K, GPU and DSP code in separate tabs<br>
+M68K assembly code tracing (step in and step over)
+11. View cartridge directory and files
