@@ -11,6 +11,8 @@ This feature has a breakpoint allowance
 5. RISC Listing Browser
 6. Stack Browser<br>
 This feature is available since the Rx version
+7. HW registers browser<br>
+This feature is available since the Rx version and display only the blitter
 
 # Debugger mode
 This mode includes the Alpine mode features and additional ones
