@@ -1,14 +1,15 @@
 The original Virtual Jaguar requires zlib, SDL, and QT5; then, for the debugger support, additional libraries have been added libelf, and libdwarf.
 
 # Qt
-Version 5.9.1 or 5.12.0 can be used.
+https://www.qt.io/<br>
+Cross-platform application development framework for desktop, embedded and mobile. Version 5.12.0 is currently used.
 
 # libdwarf
 https://www.prevanders.net/dwarf.html<br>
-DWARF debugging information library. Version 1.41 is currently used.
+DWARF debugging information library. libdwarf 20191104 is currently used.
 
 # libelf
-http://www.mr511.de/software<br>
+https://github.com/HowJnB/libelf<br>
 ELF object file access library. Version 0.8.13 is currently used.
 
 # SDL
@@ -18,4 +19,3 @@ Simple DirectMedia Layer is a cross-platform development library designed to pro
 # zlib
 https://zlib.net/<br>
 Compression Library; it can be the 1.2.8 or 1.2.11 version; the last one is currently used.
-
