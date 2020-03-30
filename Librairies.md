@@ -18,4 +18,4 @@ Simple DirectMedia Layer is a cross-platform development library designed to pro
 
 # zlib
 https://zlib.net/<br>
-Compression Library; it can be the 1.2.8 or 1.2.11 version; the last one is currently used.
+Compression Library. Version 1.2.11 is currently used.
