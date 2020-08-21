@@ -19,13 +19,17 @@ This mode includes the Alpine mode features and additional ones
 1. All Watch variables
 2. Breakpoints for M68K functions<br>
 Include delete and disable breakpoints
-3. Call Stack
-4. Exception Vector Table (M68K)
-5. Heap Allocator
-6. Locals variables
-7. Memory windows (with an extended feature)
-8. Restart of the code
-9. Save memory dump
-10. View of the current M68K, GPU and DSP code in separate tabs<br>
+3. Breakpoint for exceptions<br>
+Illegal instruction, address error, M68K Unimplemented instruction, and Exception not referenced exceptions
+4. Call Stack
+5. Exception Vector Table (M68K)
+6. Heap Allocator
+7. Locals variables
+8. Memory windows (with an extended feature)
+9. Restart of the code
+10. Save memory dump
+11. View of the current M68K, GPU and DSP code in separate tabs<br>
 M68K assembly code tracing (step in and step over)
-11. View cartridge directory and files
+12. View of the source code files in a specific tab<br>
+M68K source level tracing (step in and step over)
+13. View cartridge directory and files
