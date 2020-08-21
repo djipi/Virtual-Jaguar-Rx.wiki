@@ -6,7 +6,7 @@ Cross-platform application development framework for desktop, embedded and mobil
 
 # libdwarf
 https://www.prevanders.net/dwarf.html<br>
-DWARF debugging information library. libdwarf 20191104 is currently used.
+DWARF debugging information library. libdwarf 20200114 is currently used.
 
 # libelf
 https://github.com/HowJnB/libelf<br>
