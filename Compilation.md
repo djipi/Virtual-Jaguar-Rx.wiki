@@ -6,4 +6,4 @@ Handle only the 64 bits version of the emulator
 ## Visual Studio 2017
 Currently supported
 ## Visual Studio 2015
-No longer supported but can be updated if necessary.
+No longer supported and has been removed.
