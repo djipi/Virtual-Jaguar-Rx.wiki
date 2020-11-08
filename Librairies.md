@@ -3,10 +3,14 @@ The original Virtual Jaguar requires zlib, SDL, and QT5; then, for the debugger 
 # Qt
 https://www.qt.io/<br>
 Cross-platform application development framework for desktop, embedded and mobile. Version 5.12.0 is currently used.
+#### Windows
+It is recommended to install Qt using the [Qt Online Installer](https://www.qt.io/download-qt-installer?hsCtaTracking=99d9dd4f-5681-48d2-b096-470725510d34%7C074ddad0-fdef-4e53-8aa8-5e8a876d6ab4).
+#### Visual Studio
+It is recommended to install the [Qt Visual Studio Tools](https://marketplace.visualstudio.com/items?itemName=TheQtCompany.QtVisualStudioTools-19123)
 
 # libdwarf
 https://www.prevanders.net/dwarf.html<br>
-DWARF debugging information library. libdwarf 20200114 is currently used.
+DWARF debugging information library. libdwarf 20201020 is currently used.
 
 # libelf
 https://github.com/HowJnB/libelf<br>
