@@ -1,4 +1,4 @@
-The original Virtual Jaguar requires zlib, SDL, and QT5; then, for the debugger support, additional libraries have been added libelf, and libdwarf.
+The original Virtual Jaguar requires zlib, SDL, and Qt5; then, for the debugger support, additional libraries have been added libelf, and libdwarf.
 
 # Qt
 https://www.qt.io/<br>
