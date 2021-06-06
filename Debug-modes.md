@@ -34,3 +34,4 @@ M68K assembly code tracing (step in and step over)
 M68K & C source level tracing (step in and step over)
 13. View cartridge directory and files
 14. Output Video
+15. M68K cycles usage displays in the emulator status window
