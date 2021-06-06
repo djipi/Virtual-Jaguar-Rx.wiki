@@ -1,2 +1,1 @@
-Formats
 # jpeg
