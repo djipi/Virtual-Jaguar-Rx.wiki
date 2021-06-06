@@ -15,7 +15,7 @@ This feature is available since the Rx version
 This feature is available since the Rx version and display only the blitter
 
 # Debugger mode
-This mode includes the Alpine mode features and additional ones
+This mode includes the Alpine mode features and additional ones; to get the most of this mode, the source code must be compiled / assembled with DWARF 2 debug information.
 1. All Watch variables
 2. Breakpoints for M68K functions<br>
 Include delete and disable breakpoints
@@ -31,5 +31,6 @@ Illegal instruction, address error, M68K Unimplemented instruction, and Exceptio
 11. View of the current M68K, GPU and DSP code in separate tabs<br>
 M68K assembly code tracing (step in and step over)
 12. View of the source code files in a specific tab<br>
-M68K source level tracing (step in and step over)
+M68K & C source level tracing (step in and step over)
 13. View cartridge directory and files
+14. Output Video
