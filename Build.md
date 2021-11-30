@@ -3,7 +3,11 @@ However the makefile and his dependency are kept in shape, so in theory other pl
 
 # Linux
 Run "make -f jaguarcore.mak"<br>
-Run "qmake virtualjaguar.pro"<br>
+Run "qmake virtualjaguar.pro" to generate the Makefile<br>
+Run "make -f Makefile"
+
+# MSYS2/MinGW64
+Please use the Makefile provided<br>
 Run "make -f Makefile"
 
 # Windows
