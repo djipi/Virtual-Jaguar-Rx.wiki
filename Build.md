@@ -3,7 +3,8 @@ However the makefile and his dependency are kept in shape, so in theory other pl
 
 # Linux
 Run "make -f jaguarcore.mak"<br>
-Run "qmake virtualjaguar.pro"
+Run "qmake virtualjaguar.pro"<br>
+Run "make -f Makefile"
 
 # Windows
 ## Visual Studio
