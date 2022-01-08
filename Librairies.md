@@ -10,7 +10,7 @@ It is recommended to install the [Qt Visual Studio Tools](https://marketplace.vi
 
 # libdwarf
 https://www.prevanders.net/dwarf.html<br>
-DWARF debugging information library. libdwarf 20201201 is currently used.
+DWARF debugging information library. libdwarf 20210528 is currently supported.
 
 # libelf
 https://github.com/HowJnB/libelf<br>
