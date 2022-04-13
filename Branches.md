@@ -1,4 +1,4 @@
-4 branches are currently set.
+6 kind of branches are currently used.
 
 # master
 Branch in relation with the current Release.
@@ -10,3 +10,8 @@ Once a feature is done, it should be merged to the develop branch.
 # risc/
 Branches dedicated to the risc processors (Jerry & Tom) development or modifications.<br>
 Once a work has been completed, it should be merged to the develop branch.
+# hotfix/
+Branches dedicated to urgent/important fixes to be done.<br>
+Once a work has been completed, it should be merged to another branch and, then deleted.
+# archive/
+Obviously, such branches are dedicated to archives.
