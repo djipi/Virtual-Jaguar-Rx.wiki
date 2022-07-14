@@ -1,4 +1,4 @@
-The original Virtual Jaguar requires zlib, SDL, and Qt5; then, for the debugger support, additional libraries have been added libelf, and libdwarf.
+The original Virtual Jaguar requires zlib, SDL, OpenGL, and Qt5; then, for the debugger support, additional libraries have been added libelf, and libdwarf.
 
 # Qt
 https://www.qt.io/<br>
@@ -23,3 +23,5 @@ Simple DirectMedia Layer is a cross-platform development library designed to pro
 # zlib
 https://zlib.net/<br>
 Compression Library. Version 1.2.11 is currently used.
+
+# OpenGL
