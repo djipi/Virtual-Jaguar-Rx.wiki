@@ -15,6 +15,6 @@ Branches dedicated to urgent/important fixes to be done.<br>
 Once a work has been completed, it should be merged to another branch and, then deleted.
 # archive/
 Obviously, such branches are dedicated to archives.
-# Topic/
+# topic/
 Branches dedicated to libraries integrations, or modifications.<br>
 Once a work has been completed, it should be merged to the develop branch and, then deleted.
